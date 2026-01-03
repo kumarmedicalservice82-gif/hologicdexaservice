@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hologic Dexa Service</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f4f4; }
+        header { background:#0d6efd; color:#fff; padding:20px; text-align:center; }
+        main { padding:20px; max-width:800px; margin:auto; background:#fff; margin-top:20px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+        h1 { margin-bottom:10px; }
+        p { line-height:1.6; }
+        footer { text-align:center; padding:15px; background:#222; color:#fff; margin-top:20px; }
+        a { color:#0d6efd; text-decoration:none; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Hologic Dexa Service</h1>
+        <p>Kumar Medical Services</p>
+    </header>
+    <main>
+        <h2>Our Services</h2>
+        <p>We provide Dexa (BMD) machine services with AMC support. Trusted by healthcare providers for accurate and reliable diagnostics.</p>
+        
+        <h2>Contact Us</h2>
+        <p>📞 WhatsApp: <a href="https://wa.me/9485963730">9485963730</a></p>
+        <p>✉️ Email: <a href="mailto:kumar.medicalservice82@gmail.com">kumar.medicalservice82@gmail.com</a></p>
+        <p>🏢 Address: Plot No. 63, A-195, Industrial Area Phase 2, Panchkula</p>
+    </main>
+    <footer>
+        &copy; 2026 Hologic Dexa Service
+    </footer>
+</body>
+</html>
